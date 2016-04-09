@@ -1,4 +1,7 @@
 # Fauxbar
+
+![Fauxbar logo](https://raw.githubusercontent.com/ChrisNZL/Fauxbar/master/Fauxbar/img/fauxbar48.png)
+
 An alternative to Chrome's Omnibox.
 
 ### Fauxbar brings Firefox's Awesome Bar functionality to Google Chrome.
