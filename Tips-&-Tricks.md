@@ -117,3 +117,71 @@ Some of the features below can be adjusted or toggled within Fauxbar's Options.
   - in a new tab:
     - by pressing **Alt**+**Enter**.
 
+- As you type your query, Fauxbar may display:
+  - past queries that match your input, and/or
+  - suggestions from the selected search engine.
+
+- If a desired query or suggestion appears, you can navigate to it by:
+  - pressing the **Up Arrow** or **Down Arrow**.
+  - pressing **Tab** or **Shift**+**Tab**.
+
+- Navigating in this way will put the query or suggestion into the Search Box for you. To restore your original input, press Esc, or navigate back to the Search Box.
+
+- Queries and suggestions displayed in this way also act as mock hyperlinks:
+  - **Click** a query/suggestion to open it in the current tab.
+  - **Ctrl**+**Click** or **Middle-click** a query/suggestion to open it in a new tab.
+
+---
+
+### Quick Delete
+
+- If Quick Delete is enabled and an Address Box result or search engine query has been navigated to or hovered over and appears highlighted, pressing **Delete** will remove the result from both Fauxbar and Chrome's history. By default, you will be prompted to confirm the deletion.
+
+- You can also right-click on an Address Box result (but not a search engine suggestion) and choose to Delete from History, and you will be prompted by default to confirm the deletion.
+
+- Bookmarks can't be removed via Quick Delete. They may disappear from Fauxbar's list of results temporarily, but they will not actually be removed.
+
+---
+
+### Search Engines
+
+![](http://i.imgur.com/EC7jK.png')
+
+- Fauxbar's Search Box comes pre-loaded with the Google, DuckDuckGo, Yahoo!, and Bing search engines.
+
+- To add a new search engine to the Search Box, you can either:
+  - Visit a webpage that has a search field, then right-click its search field and select "Fauxbar: Add as search engine" from the context menu if it appears. If it does not appear, this means that Fauxbar can't add the field as a search engine, or the page has not finished loading.
+  - Go to Fauxbar's Options > Search Engines > Adding Engines and click the Add Manually button (only worth using if you know a search engine's query URL)
+
+---
+
+### Tiles
+
+![](http://i.imgur.com/b2QAL.jpg)
+
+- Tiles sit below the Address Box and/or Search Box.
+
+- There are two types of tiles:
+  - Site tiles, and
+  - App tiles.
+
+- Site tiles:
+  - Act as shortcuts to your favorite websites
+  - Use screenshots of the sites they represent
+  - ![](http://i.imgur.com/rxNT9.jpg) Can be chosen:
+    - Automatically by Fauxbar, sorted by frecency score, or
+    - Manually by you, which lets you enter a "tile editing mode" where you can:
+    - Add tiles using a modified version of the Address Box.
+    - Click and drag the tiles to rearrange.
+    - Right-click on tiles to rename them.
+
+- When Fauxbar is first installed, site tile thumbnails will be missing, but they will be generated as you visit the sites.
+
+- App tiles:
+  - ![](http://i.imgur.com/k8Wom.jpg) Represent the Chrome apps that you have installed.
+  - Are arranged alphabetically.
+  - Can by launched by:
+    - Left-clicking on them normally, or
+    - Right-clicking on them to open in a new tab or window.
+  - Can be uninstalled by:
+    - Right-clicking on an app.
