@@ -19,4 +19,4 @@
 
 ### Previous versions
 
-For previous versions, please view [Fauxbar's Google Code Changelog archive](https://code.google.com/archive/p/fauxbar/wikis/Changelog.wiki).
+For previous versions dating back to 2011, please view [Fauxbar's Google Code Changelog archive](https://code.google.com/archive/p/fauxbar/wikis/Changelog.wiki).
