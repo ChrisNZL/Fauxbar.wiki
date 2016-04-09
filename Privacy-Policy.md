@@ -1,4 +1,4 @@
-# Fauxbar's Privacy Policy
+# Fauxbar Privacy Policy
 
 **When referring to "Fauxbar" below, "Fauxbar" means the Fauxbar (or Fauxbar Lite) extension on your computer that you've installed. There is no Fauxbar company or server that this extension uses or is associated with. Fauxbar is a local, self-contained extension.**
 
