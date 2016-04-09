@@ -27,7 +27,7 @@ Main features include:
 
 - **Omnibox Integration:** Use Fauxbar within Chrome's Omnibox by pressing F+Spacebar.
 
-- **Customizable Options:** Change Fauxbar's look, feel and functionality, with over 60 configurable settings, including speech-to-text input, page pre-rendering, colors, fonts, shortcut keys, number of results displayed, and more.
+- **Customizable Options:** Change Fauxbar's look, feel and functionality, with over 60 configurable settings, including page pre-rendering, colors, fonts, shortcut keys, number of results displayed, and more.
 
 View the full list of features, take the screenshot walkthrough, learn more about how Fauxbar works, read the FAQs, or view Fauxbar's privacy policy.
 
