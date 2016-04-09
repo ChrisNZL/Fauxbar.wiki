@@ -90,7 +90,7 @@ It's 2016 now, and although development has largely stopped, I've still been usi
 
 [Fauxbar's Google Code archive](https://code.google.com/archive/p/fauxbar/) still exists, but when Google announced they were shutting down Google Code, I moved the source over here to GitHub.
 
-Some people dislike the fact that Fauxbar needs permission to access your full browser history and bookmarks, as it's a valid security concern, but that's the only way Fauxbar can calculate your URL scores. Fauxbar's source code is open and available, and I'm proud to say your data stays on your computer. I wouldn't use my own extension if it was sending data to someone else.
+Some people dislike the fact that Fauxbar needs permission to access your full browser history and bookmarks, as it's a valid security concern, but that's the only way Fauxbar can calculate your URL scores. Fauxbar's source code is open and available, and I'm proud to say your data stays on your computer. I wouldn't use my own extension if it was sending my browser history to a third-party. Please view the [Privacy Policy](https://github.com/ChrisNZL/Fauxbar/wiki/Privacy-Policy) for details.
 
 In the background, Fauxbar uses a local [WebSQL](https://en.wikipedia.org/wiki/Web_SQL_Database) database and applies a frecency score to each URL you visit, similar to Firefox (but no, Fauxbar can't access your Firefox data). Fauxbar also has very good mid-word and non-alphanumeric character searching capabilities like Firefox, which is another thing Chrome's Omnibox is not good at.
 
