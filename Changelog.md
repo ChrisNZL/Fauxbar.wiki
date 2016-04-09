@@ -1,4 +1,4 @@
-# Changelog
+# Fauxbar Changelog
 
 ### 10 April 2016 – v1.5.0
 
