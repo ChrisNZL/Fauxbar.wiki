@@ -7,6 +7,9 @@
 - Increased padding on the Address Box and Search Box.
 - Increased padding on Address Box results.
 - Removed the option and functionality for "Show speech input options" because x-webkit-speech has been deprecated and no longer works.
+- Replaced Google Code links with GitHub links in the Fauxbar menubar menu.
+- Removed Facebook and Twitter links.
+- Removed the Donate button. (if you'd still like to throw a couple of dollars my way, please purchase a copy of [my game](https://www.tallowmere.com/) instead – thanks!)
 - Fixed error occurring when attempting to create notification when indexing was complete.
 - Fixed the Options page throwing an error.
 - Fixed error occuring when clicking a number field on the Options page.
