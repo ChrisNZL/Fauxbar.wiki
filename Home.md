@@ -82,17 +82,21 @@ Fauxbar is/was a hobby project of mine that was mainly developed in 2011. Fauxba
 
 The main appeal of Fauxbar is that I implemented [Mozilla's frecency algorithm](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/Places/Frecency_algorithm) (no that's not a typo) so you can search your history and bookmarks and find exactly what you want every time, reliably, without getting frustrated. Chrome's Ominbox does not use the frecency algorithm and it suffers without it.
 
-It's 2016 now, and I've been using Fauxbar for about 5 years. Now and then there are bugs that arise when Chrome changes its API, but for the most part, Fauxbar remains as my New Tab Page because it works as expected.
+It's 2016 now, and I've been using Fauxbar for about 5 years. Now and then there are bugs that arise when Chrome changes its API, but for the most part, Fauxbar remains my New Tab Page because it works as expected.
 
-[Fauxbar's Google Code archive](https://code.google.com/archive/p/fauxbar/) still exists, but when Google announced they were shutting down Google Code, I moved the source over to GitHub.
+[Fauxbar's Google Code archive](https://code.google.com/archive/p/fauxbar/) still exists, but when Google announced they were shutting down Google Code, I moved the source over here to GitHub.
 
-Some people dislike the fact that Fauxbar needs permission to access your full browser history and bookmarks, as it's a valid security concern, but that's the only way Fauxbar can calculate your URL scores. Fauxbar's source code is open and available, and I'm proud to say that your data stays on your computer. I wouldn't use my own extension if it was sending data to someone else.
+Some people dislike the fact that Fauxbar needs permission to access your full browser history and bookmarks, as it's a valid security concern, but that's the only way Fauxbar can calculate your URL scores. Fauxbar's source code is open and available, and I'm proud to say your data stays on your computer. I wouldn't use my own extension if it was sending data to someone else.
 
 In the background, Fauxbar uses a local [WebSQL](https://en.wikipedia.org/wiki/Web_SQL_Database) database and applies a frecency score to each URL you visit, similar to Firefox (but no, Fauxbar can't access your Firefox data). Fauxbar also has very good mid-word and non-alphanumeric character searching capabilities like Firefox, which is another thing Chrome's Omnibox is not good at.
 
-These days, I've moved onto [other projects](https://www.tallowmere.com/), but I'm proud of Fauxbar and I hope you'll find it useful.
+I used to have a donate button, but if you'd like to express your thanks, please purchase a copy of [my game](https://www.tallowmere.com/) and have some fun instead :smiley:
+
+Thanks for reading. I hope you'll find Fauxbar useful.
 
 – Chris McFarland, 10 April 2016
+
+![Little Fauxbar icon](https://raw.githubusercontent.com/ChrisNZL/Fauxbar/master/Fauxbar/img/fauxbar16.png)
 
 ---
 
