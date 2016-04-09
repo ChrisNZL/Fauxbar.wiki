@@ -8,7 +8,7 @@ _An alternative to Chrome's Omnibox._
 
 **[Download Fauxbar from the Chrome Web Store](https://chrome.google.com/webstore/detail/fauxbar/hibkhcnpkakjniplpfblaoikiggkopka)**
 
-[Fauxbar Lite](https://chrome.google.com/webstore/detail/bfimmnpbjccjihohjkimphfmmebffbmk) is also available. What's the difference?
+[Fauxbar Lite](https://chrome.google.com/webstore/detail/bfimmnpbjccjihohjkimphfmmebffbmk) is also available. [What's the difference?](https://github.com/ChrisNZL/Fauxbar/wiki/FAQ#whats-the-difference-between-fauxbar-and-fauxbar-lite)
 
 Latest version: 1.5.0 (10 April 2016). [View changelog](https://github.com/ChrisNZL/Fauxbar/wiki/Changelog)
 
