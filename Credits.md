@@ -1,6 +1,6 @@
 # Fauxbar Credits
 
-Fauxbar is developed by Chris McFarland, released under the MIT license.
+Fauxbar is developed by Chris McFarland, released under the [MIT License](https://opensource.org/licenses/MIT).
 
 Parts of Fauxbar's code includes:
 
