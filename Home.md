@@ -1,8 +1,8 @@
 # Fauxbar
 
-![Fauxbar logo](https://raw.githubusercontent.com/ChrisNZL/Fauxbar/master/Fauxbar/img/fauxbar48.png)
+![Fauxbar logo](https://raw.githubusercontent.com/ChrisNZL/Fauxbar/master/Fauxbar/img/fauxbar128.png)
 
-An alternative to Chrome's Omnibox.
+_An alternative to Chrome's Omnibox._
 
 ### Fauxbar brings Firefox's Awesome Bar functionality to Google Chrome.
 
@@ -25,7 +25,7 @@ Main features include:
 
 - **Tiles**: Display thumbnails of your top sites and/or installed Chrome apps for quick access.
 
-- **Omnibox Integration:** Use Fauxbar within Chrome's Omnibox by pressing F+Spacebar.
+- **Omnibox Integration:** Use Fauxbar within Chrome's Omnibox by pressing **F**+**Spacebar**.
 
 - **Customizable Options:** Change Fauxbar's look, feel and functionality, with over 60 configurable settings, including page pre-rendering, colors, fonts, shortcut keys, number of results displayed, and more.
 
@@ -73,4 +73,24 @@ If you answered yes, then Fauxbar is for you.
 
 ---
 
-Fauxbar is not affiliated with or endorsed by Mozilla or Google.
+### A word from the author
+
+Fauxbar is/was a hobby project of mine that was mainly developed in 2011. Fauxbar was my solution to dealing with Firefox's stability issues and Chrome's unreliable Omnibox search algorithms. This was back when I used to use Firefox as my main browser, but wanted to transition to Chrome, but hated Chrome's Omnibox.
+
+The main appeal of Fauxbar is that I implemented [Mozilla's frecency algorithm](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/Places/Frecency_algorithm) (no that's not a typo) so you can search your history and bookmarks and find exactly what you want every time, reliably, without getting frustrated. Chrome's Ominbox does not use the frecency algorithm and it suffers without it.
+
+It's 2016 now, and I've been using Fauxbar for about 5 years. Now and then there are bugs that arise when Chrome changes its API, but for the most part, Fauxbar remains as my New Tab Page because it works as expected.
+
+[Fauxbar's Google Code archive](https://code.google.com/archive/p/fauxbar/) still exists, but when Google announced they were shutting down Google Code, I moved the source over to GitHub.
+
+Some people dislike the fact that Fauxbar needs permission to access your full browser history and bookmarks, as it's a valid security concern, but that's the only way Fauxbar can calculate your URL scores. Fauxbar's source code is open and available, and I'm proud to say that your data stays on your computer. I wouldn't use my own extension if it was sending data to someone else.
+
+In the background, Fauxbar uses a local [WebSQL](https://en.wikipedia.org/wiki/Web_SQL_Database) database and applies a frecency score to each URL you visit, just like Firefox. Fauxbar also has very good mid-word and non-alphanumeric character searching capabilities like Firefox, which is yet another thing that Chrome's Omnibox is not good at.
+
+These days, I've moved onto [other projects](https://www.tallowmere.com/), but I'm proud of Fauxbar and I hope you'll find it useful.
+
+– Chris McFarland, 10 April 2016
+
+---
+
+Fauxbar is not affiliated with nor endorsed by Mozilla or Google.
