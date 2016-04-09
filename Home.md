@@ -14,7 +14,7 @@ Latest version: 1.5.0 (10 April 2016). [View changelog](https://github.com/Chris
 
 ---
 
-### What is Fauxbar exactly?
+### What is Fauxbar?
 
 ![Fauxbar screenshot](http://i.imgur.com/ZHOMS.png)
 
