@@ -18,14 +18,12 @@
 
 9. Rename, edit or reorder your added search engines with ease. Google, Yahoo! and Bing are added by default.
 
-10. If you have a microphone, you can use Chrome's speech-to-text feature in the Address Box and Search Box.
+10. Fauxbar can override Chrome's Alt+D, Ctrl+L, and Ctrl+K shortcuts on most webpages, so you can avoid using the Omnibox as much as possible and use Fauxbar instead.
 
-11. Fauxbar can override Chrome's Alt+D, Ctrl+L, and Ctrl+K shortcuts on most webpages, so you can avoid using the Omnibox as much as possible and use Fauxbar instead.
+11. Choose to have either the Address Box, Search Box or Omnibox be focused when Fauxbar opens. You can also swap the position of the Address Box and Search Box, or choose to display only one or the other.
 
-12. Choose to have either the Address Box, Search Box or Omnibox be focused when Fauxbar opens. You can also swap the position of the Address Box and Search Box, or choose to display only one or the other.
+12. Easily remove unwanted pages from your Chrome history by pressing Delete when hovering over a result (if Quick Delete is enabled).
 
-13. Easily remove unwanted pages from your Chrome history by pressing Delete when hovering over a result (if Quick Delete is enabled).
+13. Customize font names, result quantities, shortcuts, styles, sizes and colors for all aspects of Fauxbar, including custom background images, so you can make Fauxbar fit in with your desktop or Chrome theme.
 
-14. Customize font names, result quantities, shortcuts, styles, sizes and colors for all aspects of Fauxbar, including custom background images, so you can make Fauxbar fit in with your desktop or Chrome theme.
-
-15. Backup, restore or reset your Fauxbar options in a snap.
+14. Backup, restore or reset your Fauxbar options in a snap.
