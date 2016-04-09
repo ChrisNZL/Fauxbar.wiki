@@ -70,9 +70,13 @@ If you answered yes, then Fauxbar is for you.
 
 ---
 
-### Articles from around the web
+### Articles from around the Web
 
-- [Replacing Chrome’s Omnibox with Fauxbar](http://www.anotherwindowsblog.com/2011/09/replacing-chrome-omnibox-fauxbar.html): "I feel like what Adblock Plus did for me in switching over to Firefox is what Fauxbar is doing for me in switching over to Chrome. It’s surprising how a single addon can have such a major impact on a browser." — **AnotherWindowsBlog**
+[Replacing Chrome’s Omnibox with Fauxbar](http://www.anotherwindowsblog.com/2011/09/replacing-chrome-omnibox-fauxbar.html):
+
+> I feel like what Adblock Plus did for me in switching over to Firefox is what Fauxbar is doing for me in switching over to Chrome. It’s surprising how a single addon can have such a major impact on a browser.
+
+— _AnotherWindowsBlog_
 
 ---
 
@@ -82,7 +86,7 @@ Fauxbar is/was a hobby project of mine that was mainly developed in 2011. Fauxba
 
 The main appeal of Fauxbar is that I implemented [Mozilla's frecency algorithm](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/Places/Frecency_algorithm) (no that's not a typo) so you can search your history and bookmarks and find exactly what you want every time, reliably, without getting frustrated. Chrome's Ominbox does not use the frecency algorithm and it suffers without it.
 
-It's 2016 now, and I've been using Fauxbar for about 5 years. Now and then there are bugs that arise when Chrome changes its API, but for the most part, Fauxbar remains my New Tab Page because it works as expected.
+It's 2016 now, and although development has largely stopped, I've still been using Fauxbar for about 5 years. Now and then there are bugs that arise when Chrome changes its API, but for the most part, Fauxbar remains my New Tab Page because it works as expected.
 
 [Fauxbar's Google Code archive](https://code.google.com/archive/p/fauxbar/) still exists, but when Google announced they were shutting down Google Code, I moved the source over here to GitHub.
 
