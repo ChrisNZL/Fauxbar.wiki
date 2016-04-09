@@ -15,7 +15,10 @@ Latest version: 1.5.0 (10 April 2016). View changelog
 ---
 
 ### What is Fauxbar exactly?
-Fauxbar is a free, open-source Google Chrome extension that provides a page that acts like Firefox's Awesome Bar, developed by Chris McFarland.
+
+![Fauxbar screenshot](http://i.imgur.com/ZHOMS.png)
+
+Fauxbar is a free, open-source Google Chrome extension that provides a page that acts like Firefox's Awesome Bar. Fauxbar is developed by Chris McFarland.
 
 Main features include:
 
@@ -85,7 +88,7 @@ It's 2016 now, and I've been using Fauxbar for about 5 years. Now and then there
 
 Some people dislike the fact that Fauxbar needs permission to access your full browser history and bookmarks, as it's a valid security concern, but that's the only way Fauxbar can calculate your URL scores. Fauxbar's source code is open and available, and I'm proud to say that your data stays on your computer. I wouldn't use my own extension if it was sending data to someone else.
 
-In the background, Fauxbar uses a local [WebSQL](https://en.wikipedia.org/wiki/Web_SQL_Database) database and applies a frecency score to each URL you visit, just like Firefox. Fauxbar also has very good mid-word and non-alphanumeric character searching capabilities like Firefox, which is yet another thing that Chrome's Omnibox is not good at.
+In the background, Fauxbar uses a local [WebSQL](https://en.wikipedia.org/wiki/Web_SQL_Database) database and applies a frecency score to each URL you visit, similar to Firefox (but no, Fauxbar can't access your Firefox data). Fauxbar also has very good mid-word and non-alphanumeric character searching capabilities like Firefox, which is another thing Chrome's Omnibox is not good at.
 
 These days, I've moved onto [other projects](https://www.tallowmere.com/), but I'm proud of Fauxbar and I hope you'll find it useful.
 
