@@ -22,7 +22,7 @@ Fauxbar is a free, open-source Google Chrome extension that provides a page that
 
 Main features include:
 
-- **Address Box:** Precisely find your history items, bookmarks and opened tabs. Results are ranked using Mozilla's frecency algorithm, just like Firefox, with full support for mid-word searching and non-alphanumeric characters. Or, type in a search engine keyword and search the Internet.
+- **Address Box:** Precisely find your history items, bookmarks and opened tabs. Results are ranked using Mozilla's frecency algorithm, just like Firefox, with full support for mid-word searching and non-alphanumeric characters. Or, type in a search engine keyword and search the Web.
 
 - **Search Box:** Use your favorite websites' search engines within Fauxbar, with the ability to display query suggestions as you type.
 
