@@ -14,9 +14,9 @@
 - Removed the Support section from the Options page. (the links to the GitHub [Issues](https://github.com/ChrisNZL/Fauxbar/issues) page from the Fauxbar menu is good enough)
 - Removed instructions to email error logs from the error log viewer. Please submit issues to the [Issue Tracker](https://github.com/ChrisNZL/Fauxbar/issues) if needed.
 - The Options page now refreshes itself if you change to a different tab and then switch back, in an effort to resolve an issue where images within the Options page become hidden for some I can't figure out.
-- Fixed and error occurring when attempting to create notification when indexing was complete.
+- Fixed an error occurring when attempting to create a notification when indexing was complete.
 - Fixed the Options page throwing an error.
-- Fixed and error occurring when clicking a number field on the Options page.
+- Fixed an error occurring when clicking a number field on the Options page.
 - Fixed an issue where using a search engine in the Address Box would increase the Address Box's padding.
 - Fixed site tile titles that were too long sometimes not wrapping and increasing the tile's height.
 - Fixed Address Box and Search Box icons sometimes being hidden when returning back to an open Fauxbar tab.
