@@ -13,7 +13,7 @@
 - Removed the Donate button. (though if you'd like to throw a couple of dollars my way, please purchase a copy of [my game](https://www.tallowmere.com/) and have some fun!)
 - Removed the Support section from the Options page. (the links to the GitHub [Issues](https://github.com/ChrisNZL/Fauxbar/issues) page from the Fauxbar menu is good enough)
 - Removed instructions to email error logs from the error log viewer. Please submit issues to the [Issue Tracker](https://github.com/ChrisNZL/Fauxbar/issues) if needed.
-- The Options page now refreshes itself if you change to a different tab and then switch back, in an effort to resolve an issue where images within the Options page become hidden for some I can't figure out.
+- The Options page now refreshes itself if you change to a different tab and then switch back, in an effort to resolve an issue where images within the Options page become hidden for some reason I can't figure out.
 - Fixed an error occurring when attempting to create a notification when indexing was complete.
 - Fixed the Options page throwing an error.
 - Fixed an error occurring when clicking a number field on the Options page.
