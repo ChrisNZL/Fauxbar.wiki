@@ -10,8 +10,8 @@
 - Removed the option and functionality for "Show speech input options" because x-webkit-speech has been deprecated and no longer works.
 - Replaced Google Code links with GitHub links in the Fauxbar menubar menu.
 - Removed Facebook and Twitter links.
-- Removed the Donate button. (if you'd still like to throw a couple of dollars my way, please purchase a copy of [my game](https://www.tallowmere.com/) and have some fun!)
-- Removed the Support section from the Options page. (the links to the Issues GitHub page from the Fauxbar menu is good enough)
+- Removed the Donate button. (though if you'd like to throw a couple of dollars my way, please purchase a copy of [my game](https://www.tallowmere.com/) and have some fun!)
+- Removed the Support section from the Options page. (the links to the GitHub [Issues](https://github.com/ChrisNZL/Fauxbar/issues) page from the Fauxbar menu is good enough)
 - Removed instructions to email error logs from the error log viewer. Please submit issues to the Issue Tracker if needed.
 - The Options page now refreshes itself if you change to a different tab and then switch back, in an effort to resolve an issue where images within the Options page become hidden for some I can't figure out.
 - Fixed and error occurring when attempting to create notification when indexing was complete.
