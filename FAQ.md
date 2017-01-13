@@ -113,7 +113,7 @@ The various Fauxbar extensions can be downloaded from the Chrome Web Store:
 
 If you already have Fauxbar, Fauxbar Lite, or Fauxbar Memory Helper installed, and a new update has been released, you can either wait for Chrome to automatically install the update within a few hours, or:
 
-1. Go to **chrome://chrome/extensions/**
+1. Go to **chrome://extensions/**
 2. Click **Developer mode**
 3. Click **Update extensions now**
 
