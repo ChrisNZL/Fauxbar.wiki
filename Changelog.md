@@ -1,5 +1,18 @@
 # Fauxbar Changelog
 
+### 16 January 2017 – v1.6.0
+
+- Added new option: "Highlight matching words":
+ - Available under Options > Address Box > Results.
+ - Colors can be changed under Colors & Styling.
+- macOS: Improved readability:
+ - Increased padding on elements.
+ - macOS' menu font is now used.
+- Fixed an issue where clicking "Reindex..." under Options > Management would not show the indexing progress screen.
+- Fixed an issue where the Options' close button was not positioning properly.
+
+---
+
 ### 10 April 2016 – v1.5.0
 
 - Added [DuckDuckGo](https://duckduckgo.com/) as a default search engine.
