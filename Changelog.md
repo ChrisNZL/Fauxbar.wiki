@@ -1,5 +1,11 @@
 # Fauxbar Changelog
 
+### 5 February 2017 – v1.6.1
+
+- Fixed a keyword issue.
+
+---
+
 ### 16 January 2017 – v1.6.0
 
 - Added new option: "Highlight matching words":
