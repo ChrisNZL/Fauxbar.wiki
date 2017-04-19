@@ -1,5 +1,12 @@
 # Fauxbar Changelog
 
+### 19 April 2017 - v1.7.0
+
+ - Added the ability to open all bookmarks from a folder.
+ - Fixed an issue where certain app types wouldn't launch.
+
+---
+
 ### 5 February 2017 – v1.6.1
 
 - Fixed a keyword issue.
