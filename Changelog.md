@@ -1,6 +1,20 @@
 # Fauxbar Changelog
 
-### 19 April 2017 - v1.7.0
+### 5 December 2017 – v1.7.1
+
+- Added encoding options beside each search engine to choose how to handle space characters.
+- Added an option to not record errors.
+- Google's "I'm Feeling Lucky" fallback Address Box behaviour has been removed for new installations; a regular search is now performed instead.
+- Updated the security policy to allow `http` and `https` images to be loaded as Fauxbar's background image.
+- Updated Bing and Yahoo! search engines to use https.
+- Tidied the menubar.
+- Fixed an issue where URL keywords weren't getting deleted if a keyworded URL was removed from the user's history or bookmarks.
+- Fixed an issue where certain apps wouldn't launch.
+- Fixed an issue when clicking the "Edit Tiles" button from the Options page.
+
+---
+
+### 19 April 2017 – v1.7.0
 
  - Added the ability to open all bookmarks from a folder.
  - Fixed an issue where certain app types wouldn't launch.
