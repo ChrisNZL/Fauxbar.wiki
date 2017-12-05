@@ -1,5 +1,11 @@
 # Fauxbar Changelog
 
+### 6 December 2017 – v1.7.2
+
+- Fixed an issue where the search engine table wasn't getting updated with the new encoding column.
+
+---
+
 ### 5 December 2017 – v1.7.1
 
 - Added encoding options beside each search engine to choose how to handle space characters.
