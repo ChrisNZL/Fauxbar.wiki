@@ -198,3 +198,9 @@ Since it's impossible to add or modify a bar to Chrome's UI, Fauxbar's "bar" is 
 ### What is Fauxbar's logo supposed to be?
 
 It's a red panda. A faux fox, if you will.
+
+---
+
+### How do I uninstall Fauxbar?
+
+To remove Fauxbar, go to `chrome://extensions` and click the trashcan icon beside Fauxbar.
