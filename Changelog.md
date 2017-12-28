@@ -1,5 +1,12 @@
 # Fauxbar Changelog
 
+### 29 December 2017 – v1.7.3
+
+- Fixed an Address Box issue where quotes in URLs could make Fauxbar hang.
+- Removed Fauxbar's "Delete from history" and "Quick Delete" features due to an issue with Chromium's History API not deleting URLs.
+
+---
+
 ### 6 December 2017 – v1.7.2
 
 - Fixed an issue where the search engine table wasn't getting updated with the new encoding column.
