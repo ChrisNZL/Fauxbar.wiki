@@ -1,5 +1,11 @@
 # Fauxbar Changelog
 
+### 16 January 2018 – v1.7.4
+
+- Improved AJAX performance.
+
+---
+
 ### 29 December 2017 – v1.7.3
 
 - Fixed an Address Box issue where quotes in URLs could make Fauxbar hang.
