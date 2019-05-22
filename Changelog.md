@@ -1,5 +1,28 @@
 # Fauxbar Changelog
 
+### 23 May 2019 – v1.8.0
+
+Added trimming options under Options > General > Input Boxes:
+- Trim pasted text, and
+- Trim search queries.
+
+Since [Google deprecated Chrome Apps back in 2017](https://blog.chromium.org/2016/08/from-chrome-apps-to-web.html):
+- The option to show App Tiles is now off by default.
+- The option to show Apps on Fauxbar's menu bar is now off by default.
+
+Other fixes and improvements:
+- Updated keyboard shortcut instructions.
+- Added <kbd>keyboard styling</kbd> around certain keyboard shortcut examples.
+- Fixed a potential window-closing issue.
+- Fixed an issue where Address Box results would display `Error: URI malformed`.
+- Fixed a search query POST encoding issue (with thanks to [Warren Bank](https://github.com/warren-bank)).
+- Fixed an error that could occur on webpages that did not have a `<title>` set.
+- Fixed Address Box results' Right-click > Edit Bookmark context menu links being outdated.
+- Fixed an issue where Site Tiles without a URL would cause an error.
+- Fixed Chrome icons in Fauxbar's menu bar being outdated.
+
+---
+
 ### 16 January 2018 – v1.7.4
 
 - Improved AJAX performance.
