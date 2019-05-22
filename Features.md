@@ -39,8 +39,8 @@ Fauxbar's features include:
 
 ### Other features:
 
-- Omnibox integration: type F+Spacebar to access Fauxbar without leaving the page you're on
-- Override Chrome's Alt+D, Ctrl+L and Ctrl+K commands with Fauxbar's equivalents
+- Omnibox integration: type <kbd>F</kbd>+<kbd>Spacebar</kbd> to access Fauxbar without leaving the page you're on
+- Override Chrome's <kbd>Alt</kbd>+<kbd>D</kbd>, <kbd>Ctrl</kbd>+<kbd>L</kbd>, and <kbd>Ctrl</kbd>+<kbd>K</kbd> commands with Fauxbar's equivalents
 - Choose font names, sizes, colors and background image
 - Let Fauxbar take focus away from Chrome's Omnibox automatically, or keep it as is
 - Choose the number of results to display at a time
