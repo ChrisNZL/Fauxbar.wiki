@@ -90,7 +90,7 @@ Installed Chrome apps can also be viewed as tiles.
 
 A condensed version of Fauxbar's Address Box can be accessed from Chrome's Omnibox.
 
-By pressing F and then Spacebar, you can find your history items and bookmarks using Fauxbar from the Omnibox. This can be handy if you don't feel like opening the main Fauxbar page.
+By pressing <kbd>F</kbd>+<kbd>Spacebar</kbd>, you can find your history items and bookmarks using Fauxbar from the Omnibox. This can be handy if you don't feel like opening the main Fauxbar page.
 
 ---
 
