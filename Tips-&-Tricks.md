@@ -32,12 +32,12 @@ Some of the features below can be adjusted or toggled within Fauxbar's Options.
 
 ![](http://i.imgur.com/bFHEH.jpg)
 
-- Focus the Address Box by pressing **Alt**+**D** or **Ctrl**+**L** within Fauxbar and other webpages.
+- Focus the Address Box by pressing <kbd>Alt</kbd>+<kbd>D</kbd> or <kbd>Ctrl</kbd>+<kbd>L</kbd> within Fauxbar and other webpages.
 
 - Display your top pages:
- - by clicking the down-arrow/triangle on the right-side of the Address Box.
- - by double-clicking the Address Box when it's empty.
- - by pressing the **Down Arrow** when the Address Box is focused and empty.
+  - by clicking the down-arrow/triangle on the right-side of the Address Box.
+  - by double-clicking the Address Box when it's empty.
+  - by pressing the <kbd>Down Arrow</kbd> when the Address Box is focused and empty.
 
 - To find history items and bookmarks, type words into the Address Box;
  - Fauxbar will display results with pages whose titles and/or URLs match your words, ordered by:
@@ -52,28 +52,27 @@ Some of the features below can be adjusted or toggled within Fauxbar's Options.
 - If any sites or domains are entered in your URL blacklist (available from Fauxbar's Options > Address Box > Results), matching results will be filtered out and will not be shown to you.
 
 - If a desired result appears, you can navigate to it by:
-  - pressing the **Up Arrow** or **Down Arrow**.
-  - pressing **Tab** or **Shift**+**Tab**.
+  - pressing the <kbd>Up Arrow</kbd> or <kbd>Down Arrow</kbd>.
+  - pressing <kbd>Tab</kbd> or <kbd>Shift</kbd>+<kbd>Tab</kbd>.
 
-- Navigating in this way will put the result's URL into the Address Box. To restore your original input, press Esc, or navigate back to the Address Box.
+- Navigating in this way will put the result's URL into the Address Box. To restore your original input, press <kbd>Esc</kbd>, or navigate back to the Address Box.
 
 - Results also act as clickable hyperlinks:
   - **Click** a result to open it in the current tab.
-  - **Ctrl**+**Click** or **Middle-click** a result to open it in a new tab.
-  - **Shift**+**Click** a result to open it in a new window.
+  - <kbd>Ctrl</kbd>+**Click** or **Middle-click** a result to open it in a new tab.
+  - <kbd>Shift</kbd>+**Click** a result to open it in a new window.
   - ![](http://i.imgur.com/fP8FG.jpg) **Right-click** a result to perform other actions, such as:
     - Open link in a new tab or window.
     - Copy the link's address.
     - Add the link as a Chrome bookmark, or edit an existing bookmark.
-    - Delete the result from Chrome's history (aka Quick Delete).
     - Add a Fauxbar-only keyword to the link.
 
 - If a result is already opened as a tab in the current window, "Switch to tab" will be displayed. Clicking this result will have Chrome change focus to the existing tab.
 
 - When you want to go to your Address Box's input:
-  - press **Enter** to go to the entered address in the current tab.
-  - press **Alt**+**Enter** to go to the entered address in a new tab.
-  - press **Ctrl**+**Enter** to wrap `http://www.` and `.com` around your input, and go to the address in the current tab.
+  - press <kbd>Enter</kbd> to go to the entered address in the current tab.
+  - press <kbd>Alt</kbd>+<kbd>Enter</kbd> to go to the entered address in a new tab.
+  - press <kbd>Ctrl</kbd>+<kbd>Enter</kbd> to wrap `http://www.` and `.com` around your input, and go to the address in the current tab.
   - click the "go arrow" icon to go to the entered address in the current tab.
 
 ![](http://i.imgur.com/m3Eg3.jpg)
@@ -84,7 +83,7 @@ Some of the features below can be adjusted or toggled within Fauxbar's Options.
 
 - Fauxbar's search engines can also be used within the Address Box by:
   - clicking the down-arrow/triangle beside the globe icon, or
-  - typing a search engine's keyword and pressing Spacebar
+  - typing a search engine's keyword and pressing <kbd>Spacebar</kbd>
 
 --- 
 
@@ -92,11 +91,11 @@ Some of the features below can be adjusted or toggled within Fauxbar's Options.
 
 ![](http://i.imgur.com/PUm9R.jpg)
 
-- You can use a simplified version of Fauxbar's Address Box from within Chrome's Omnibox. To do so, focus the Omnibox and press **F**+**Spacebar**, then you can either:
+- You can use a simplified version of Fauxbar's Address Box from within Chrome's Omnibox. To do so, focus the Omnibox and press <kbd>F</kbd>+<kbd>Spacebar</kbd>, then you can either:
   - type some words, and matching results from Fauxbar's index will be displayed, or
-  - just press **Enter** and the tab will open Fauxbar's main page.
+  - just press <kbd>Enter</kbd> and the tab will open Fauxbar's main page.
 
-- "Switch to tab" functionality still works this way, but auto-completing URLs, opening results in new tabs or windows, and Quick Delete are not available when using Fauxbar from within the Omnibox. Chrome's Omnibox may also impose its own limit of how many results can be displayed at once.
+- "Switch to tab" functionality still works this way, but auto-completing URLs and opening results in new tabs or windows is not available when using Fauxbar from within the Omnibox. Chrome's Omnibox may also impose its own limit of how many results can be displayed at once.
 
 ---
 
@@ -108,38 +107,28 @@ Some of the features below can be adjusted or toggled within Fauxbar's Options.
 
 - To choose which search engine to use:
   - Click the down arrow/triangle on the left side of the Search Box (or Address Box), or
-  - Type a search engine's keyword and press Spacebar.
+  - Type a search engine's keyword and press <kbd>Spacebar</kbd>.
 
 - To search, type a query into the Search Box. Then, you can perform your search:
   - in the current tab:
-    - by pressing **Enter**, or
+    - by pressing <kbd>Enter</kbd>, or
     - by clicking the maginifying glass icon.
   - in a new tab:
-    - by pressing **Alt**+**Enter**.
+    - by pressing <kbd>Alt</kbd>+<kbd>Enter</kbd>.
 
 - As you type your query, Fauxbar may display:
   - past queries that match your input, and/or
   - suggestions from the selected search engine.
 
 - If a desired query or suggestion appears, you can navigate to it by:
-  - pressing the **Up Arrow** or **Down Arrow**.
-  - pressing **Tab** or **Shift**+**Tab**.
+  - pressing the <kbd>Up Arrow</kbd> or <kbd>Down Arrow</kbd>.
+  - pressing <kbd>Tab</kbd> or <kbd>Shift</kbd>+<kbd>Tab</kbd>.
 
-- Navigating in this way will put the query or suggestion into the Search Box for you. To restore your original input, press Esc, or navigate back to the Search Box.
+- Navigating in this way will put the query or suggestion into the Search Box for you. To restore your original input, press <kbd>Esc</kbd>, or navigate back to the Search Box.
 
 - Queries and suggestions displayed in this way also act as mock hyperlinks:
   - **Click** a query/suggestion to open it in the current tab.
-  - **Ctrl**+**Click** or **Middle-click** a query/suggestion to open it in a new tab.
-
----
-
-### Quick Delete
-
-- If Quick Delete is enabled and an Address Box result or search engine query has been navigated to or hovered over and appears highlighted, pressing **Delete** will remove the result from both Fauxbar and Chrome's history. By default, you will be prompted to confirm the deletion.
-
-- You can also right-click on an Address Box result (but not a search engine suggestion) and choose to Delete from History, and you will be prompted by default to confirm the deletion.
-
-- Bookmarks can't be removed via Quick Delete. They may disappear from Fauxbar's list of results temporarily, but they will not actually be removed.
+  - <kbd>Ctrl</kbd>+**Click** or **Middle-click** a query/suggestion to open it in a new tab.
 
 ---
 
