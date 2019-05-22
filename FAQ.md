@@ -165,7 +165,7 @@ The Search Box and Address Box can be toggled via Fauxbar's Options > General > 
 
 ### How do I use Fauxbar from Chrome's Omnibox?
 
-To use an Omniboxified version of Fauxbar's Address Box, focus Chrome's Omnibox and press **F**+**Spacebar**, then type to find your desired bookmark or history page.
+To use an Omniboxified version of Fauxbar's Address Box, focus Chrome's Omnibox and press <kbd>F</kbd>+<kbd>Spacebar</kbd>, then type to find your desired bookmark or history page.
 
 ---
 
