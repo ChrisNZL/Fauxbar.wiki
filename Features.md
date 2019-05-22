@@ -12,7 +12,7 @@ Fauxbar's features include:
 - Consistent URL auto-fill / auto-complete
 - Intelligent page pre-rendering
 - Keyword shortcuts for your favorite websites
-- Right-click options such as Add/Edit Bookmark, Add/Edit Keyword, and Delete from History
+- Right-click options such as Add/Edit Bookmark and Add/Edit Keyword
 - Paste & Go
 - Search engine keyword shortcuts
 - URL blacklist
