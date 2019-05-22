@@ -10,7 +10,7 @@
 
 5. Fauxbar ranks your history items and bookmarks using Mozilla's frecency algorithm, in a similar manner to Firefox. You can alter the weighting and bonus scores if desired.
 
-6. Use Fauxbar's Address Box functionality within Chrome's Omnibox by pressing F and Spacebar.
+6. Use Fauxbar's Address Box functionality within Chrome's Omnibox by pressing <kbd>F</kbd>+<kbd>Spacebar</kbd>.
 
 7. Search engines are selectable from the Search Box. As you type, suggestions from the search engine can be displayed (if available), as well as past queries you've entered before.
 
