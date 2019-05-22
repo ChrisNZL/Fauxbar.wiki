@@ -16,9 +16,9 @@
 
 8. To add a new search engine, visit a website containing the search engine you desire, and Fauxbar will ask if you'd like to add it (an orange/blue Fauxbar+ icon will appear within the Omnibox). Works with almost all webpages containing a search input box, even ones that don't use the OpenSearch format.
 
-9. Rename, edit or reorder your added search engines with ease. Google, Yahoo! and Bing are added by default.
+9. Rename, edit or reorder your added search engines with ease. Google, DuckDuckGo, Bing, and Yahoo! are added by default.
 
-10. Fauxbar can override Chrome's Alt+D, Ctrl+L, and Ctrl+K shortcuts on most webpages, so you can avoid using the Omnibox as much as possible and use Fauxbar instead.
+10. Fauxbar can override Chrome's <kbd>Alt</kbd>+<kbd>D</kbd>, <kbd>Ctrl</kbd>+<kbd>L</kbd>, and <kbd>Ctrl</kbd>+<kbd>K</kbd> shortcuts on most webpages, so you can avoid using the Omnibox as much as possible and use Fauxbar instead.
 
 11. Choose to have either the Address Box, Search Box or Omnibox be focused when Fauxbar opens. You can also swap the position of the Address Box and Search Box, or choose to display only one or the other.
 
