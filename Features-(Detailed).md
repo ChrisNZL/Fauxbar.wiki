@@ -22,8 +22,6 @@
 
 11. Choose to have either the Address Box, Search Box or Omnibox be focused when Fauxbar opens. You can also swap the position of the Address Box and Search Box, or choose to display only one or the other.
 
-12. Easily remove unwanted pages from your Chrome history by pressing Delete when hovering over a result (if Quick Delete is enabled).
+12. Customize font names, result quantities, shortcuts, styles, sizes and colors for all aspects of Fauxbar, including custom background images, so you can make Fauxbar fit in with your desktop or Chrome theme.
 
-13. Customize font names, result quantities, shortcuts, styles, sizes and colors for all aspects of Fauxbar, including custom background images, so you can make Fauxbar fit in with your desktop or Chrome theme.
-
-14. Backup, restore or reset your Fauxbar options in a snap.
+13. Backup, restore or reset your Fauxbar options in a snap.
