@@ -1,5 +1,14 @@
 # Fauxbar Changelog
 
+### 14 June 2019 – v1.8.1
+
+- Fixed a database locking issue that was introduced in Chrome 75.
+- Slightly increased Address Box result padding.
+- Added info when prompting to add an Address Box result keyword.
+- Updated suggested keyboard shortcuts.
+
+---
+
 ### 23 May 2019 – v1.8.0
 
 Added trimming options under Options > General > Input Boxes:
