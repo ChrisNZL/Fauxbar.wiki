@@ -10,7 +10,7 @@ _An alternative to Chrome's Omnibox._
 
 [Fauxbar Lite](https://chrome.google.com/webstore/detail/bfimmnpbjccjihohjkimphfmmebffbmk) is also available. [What's the difference?](https://github.com/ChrisNZL/Fauxbar/wiki/FAQ#whats-the-difference-between-fauxbar-and-fauxbar-lite)
 
-Latest version: 1.8.0 (23 May 2019). [View changelog](https://github.com/ChrisNZL/Fauxbar/wiki/Changelog)
+Latest version: 1.8.1 (14 June 2019). [View changelog](https://github.com/ChrisNZL/Fauxbar/wiki/Changelog)
 
 ---
 
